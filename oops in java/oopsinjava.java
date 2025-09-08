@@ -41,14 +41,28 @@ class Cat extends Animal {
     }
 }
 
+class Lion extends Animal{
+public Lion (String name){
+	super(name);	
+	}
+	
+	@Override
+	public void makeSound()
+	{
+	System.out.println(getName() + "Says : ROARING .....!!");
+	}
+}
+
 // Main class
 public class OOPExample {
     public static void main(String[] args) {
         // Polymorphism: Parent reference, child objects
         Animal myDog = new Dog("Tommy");
         Animal myCat = new Cat("Kitty");
+	Animal myLion = new Lion("Bahubali");
 
         myDog.makeSound();  // Runtime polymorphism → Dog version executes
         myCat.makeSound();  // Runtime polymorphism → Cat version executes
+	myLion.makeSound();
     }
 }
